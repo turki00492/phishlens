@@ -1,0 +1,22 @@
+From: Turki Salman <turki@university.edu.sa>
+To: Class Mailing List <data-eng-2026@university.edu.sa>
+Subject: Midterm study guide - final version
+Date: Mon, 08 Dec 2026 09:00:12 +0000
+Reply-To: turki@university.edu.sa
+Message-ID: <guide-2026@university.edu.sa>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hi everyone,
+
+I finished the study guide for the data engineering midterm. It covers
+the lecture slides: the OLTP vs OLAP comparison, the data lake layers,
+and the R-B-S-A cloud tools (Redshift, BigQuery, Snowflake, Synapse).
+
+The guide is in the shared folder. Please review it before Thursday's
+review session and add anything I missed.
+
+Good luck on the exam!
+
+Best regards,
+Turki

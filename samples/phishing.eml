@@ -1,0 +1,24 @@
+From: PayPal Support <support@paypa1-secure.top>
+To: victim@example.com
+Subject: Urgent! Verify Your Account
+Date: Mon, 08 Dec 2026 10:14:02 +0000
+Reply-To: recovery@qq9873.tk
+Return-Path: <bounce@mail.qq9873.tk>
+Message-ID: <x9f82@mail.qq9873.tk>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Your account will be <b>suspended within 24 hours</b> due to unusual
+activity detected on your profile. You must <b>verify your account
+immediately</b>.</p>
+<p><a href="http://192.0.2.1/login">Click here immediately to verify your
+password</a> or your account will be permanently deactivated!!!</p>
+<form action="http://192.0.2.1/login" method="post">
+<input type="password" name="pw" placeholder="Enter your password">
+<input type="submit" value="Verify Account Now">
+</form>
+<p>Act now. Failure to confirm your identity will result in permanent
+loss of access.</p>
+</body></html>
