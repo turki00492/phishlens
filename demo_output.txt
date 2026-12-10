@@ -1,0 +1,99 @@
+##############################################################
+# Demo 1: bundled phishing sample (.eml)
+##############################################################
+==============================================================
+PhishLens analysis report
+==============================================================
+Subject : Urgent! Verify Your Account
+From    : PayPal Support <support@paypa1-secure.top>
+To      : victim@example.com
+--------------------------------------------------------------
+RESULT  : 96/100  ->  PHISHING
+Strong phishing indicators found. Do NOT click any link, do not reply, do not open attachments. Delete or report it.
+(PHISHING: مؤشرات تصيد قوية: لا تفتح الروابط أو المرفقات، بل احذف الرسالة أو أبلغ عنها.)
+--------------------------------------------------------------
+How this score was computed:
+  - AI model (TF-IDF + Logistic Regression): P(phishing) = 0.93 (confidence 0.85) [weight 0.6]
+  - Rule engine: 100/100 [weight 0.4]
+--------------------------------------------------------------
+Why it looks suspicious (rules that fired):
+  [+] Domain uses a TLD commonly abused by phishers: paypa1-secure.top  (weight 12)
+  [+] Reply-To domain (qq9873.tk) differs from the From domain (paypa1-secure.top)  (weight 20)
+  [+] Return-Path domain (mail.qq9873.tk) differs from the From domain (paypa1-secure.top)  (weight 15)
+  [+] Display name 'PayPal Support' mentions 'paypal' but the sender domain is 'paypa1-secure.top'  (weight 22)
+  [+] Urgency/threat language detected: account will be suspended, act now, click here immediately, deactivated  (weight 18)
+  [+] Asks the user to submit credentials/OTP: confirm your identity, password, verify your password  (weight 20)
+  [+] 4 exclamation marks used  (weight 8)
+  [+] HTML body contains a form (possible in-email credential harvesting)  (weight 18)
+--------------------------------------------------------------
+Words that most influenced the AI model (phishing-leaning):
+  * 'account'  (contribution 0.221)
+  * 'your'  (contribution 0.208)
+  * 'verify'  (contribution 0.173)
+  * 'your account'  (contribution 0.155)
+  * 'to'  (contribution 0.128)
+--------------------------------------------------------------
+Safety note: this analysis was performed fully offline. No URL was fetched, no DNS was resolved, no attachment was executed.
+
+##############################################################
+# Demo 2: bundled legitimate sample (.eml)
+##############################################################
+==============================================================
+PhishLens analysis report
+==============================================================
+Subject : Midterm study guide - final version
+From    : Turki Salman <turki@university.edu.sa>
+To      : Class Mailing List <data-eng-2026@university.edu.sa>
+--------------------------------------------------------------
+RESULT  : 17/100  ->  SAFE
+No meaningful phishing indicators were found. Treat as normal mail, but stay alert.
+(SAFE: لا توجد مؤشرات تصيد مهمة - تعامل مع الرسالة كبريد عادي.)
+--------------------------------------------------------------
+How this score was computed:
+  - AI model (TF-IDF + Logistic Regression): P(phishing) = 0.29 (confidence 0.43) [weight 0.6]
+  - Rule engine: 0/100 [weight 0.4]
+--------------------------------------------------------------
+No rule-based phishing indicators fired.
+--------------------------------------------------------------
+Words that most influenced the AI model (phishing-leaning):
+  * 'and'  (contribution 0.095)
+  * 'the'  (contribution 0.041)
+  * 'before'  (contribution 0.036)
+  * 'it'  (contribution 0.032)
+  * 'final'  (contribution 0.023)
+--------------------------------------------------------------
+Safety note: this analysis was performed fully offline. No URL was fetched, no DNS was resolved, no attachment was executed.
+
+##############################################################
+# Demo 3: pasted raw text (the example from the assignment)
+##############################################################
+==============================================================
+PhishLens analysis report
+==============================================================
+Subject : Urgent! Verify Your Account
+From    : support@example.com
+To      : (unknown)
+Links   : 1 found (inspected as text only, never opened)
+--------------------------------------------------------------
+RESULT  : 80/100  ->  PHISHING
+Strong phishing indicators found. Do NOT click any link, do not reply, do not open attachments. Delete or report it.
+(PHISHING: مؤشرات تصيد قوية: لا تفتح الروابط أو المرفقات، بل احذف الرسالة أو أبلغ عنها.)
+--------------------------------------------------------------
+How this score was computed:
+  - AI model (TF-IDF + Logistic Regression): P(phishing) = 0.91 (confidence 0.83) [weight 0.6]
+  - Rule engine: 63/100 [weight 0.4]
+--------------------------------------------------------------
+Why it looks suspicious (rules that fired):
+  [+] Link uses a raw IP address instead of a domain name: http://192.0.2.1/login  (weight 25)
+  [+] Urgency/threat language detected: account will be suspended, click here immediately, immediately, suspended  (weight 18)
+  [+] Asks the user to submit credentials/OTP: password, verify your password  (weight 20)
+--------------------------------------------------------------
+Words that most influenced the AI model (phishing-leaning):
+  * 'account'  (contribution 0.268)
+  * 'your'  (contribution 0.255)
+  * 'verify'  (contribution 0.240)
+  * 'your account'  (contribution 0.189)
+  * 'verify your'  (contribution 0.149)
+--------------------------------------------------------------
+Safety note: this analysis was performed fully offline. No URL was fetched, no DNS was resolved, no attachment was executed.
+
